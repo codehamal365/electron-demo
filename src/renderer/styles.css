@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 自定义滚动条 */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1e293b;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #475569;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #64748b;
+}
+
+/* 禁用默认的拖拽行为 */
+body {
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* 无边框窗口的拖拽区域 */
+.draggable {
+  -webkit-app-region: drag;
+}
+
+/* 拖拽区域内的按钮需要可点击 */
+.draggable button {
+  -webkit-app-region: no-drag;
+}
